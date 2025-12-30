@@ -1,0 +1,70 @@
+*{
+  padding: 0px;
+  margin: 0px;
+ box-sizing: border-box;
+}
+/* Container for all hotel cards */
+.hotel-container {
+  display: flex;
+  flex-direction: row;        /* row-wise */
+  flex-wrap: wrap;            /* move to next row */
+  gap: 20px;
+  padding: 20px;
+  /* justify-content: flex-start; */
+ 
+  /* color:lawngreen; */
+}
+
+/* Each hotel card */
+#hotelCards {
+  width: 200px;               /* fixed width → row layout */
+  border: 3px solid black;
+   /* flex-direction: row; */
+  border-radius: 10px;
+  background-color: rgb(130, 11, 120);
+  box-shadow: 0 8px 22px rgba(9, 33, 170, 0.741);
+  transition: transform 0.3s ease;
+
+}
+
+#hotelCards:hover {
+  transform: translateY(-5px);
+  
+}
+
+/* Card content */
+.hotel-content {
+  padding: 14px;
+    color: lawngreen;
+ 
+}
+
+/* Image */
+.hotel-content img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* Title */
+.hotel-content h1 {
+  font-size: 18px;
+  margin: 8px 0;
+}
+
+/* Info row */
+.hotel-info {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 8px;
+}
+
+/* Amenities */
+.amenities ol {
+  padding-left: 16px;
+  margin-top: 6px;
+}
+
+
+
